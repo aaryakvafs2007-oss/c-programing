@@ -1,0 +1,23 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+int n,len=0,f=0,vow=0,con=0;
+scanf("%d",&n);
+char str[n];
+scanf("%s",&str);
+for(int i=0;i<n;i++)
+{
+if(str[i]=='a'||str[i]=='e'||str[i]=='i'||str[i]=='o'||str[i]=='u'||str[i]=='A'||str[i]=='E'||
+str[i]=='I'||str[i]=='O'||str[i]=='U')
+{
+vow++;
+}
+else
+{
+con++;
+}
+}
+printf("Vowel %d\n",vow);
+printf("Constant %d",con);
+}
